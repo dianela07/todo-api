@@ -1,0 +1,42 @@
+# Variables de entorno
+.env
+.env.*
+
+# Entornos virtuales de Python
+venv/
+env/
+ENV/
+venv*/
+env*/
+ENV*/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuciones / instalaciones
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
